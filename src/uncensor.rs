@@ -22,10 +22,10 @@ const OFF_TARRAY_NUM: usize = 0x08;
 #[cfg(any(feature = "measure", feature = "vehicle"))]
 const OFF_CONTROLLER_PAWN: usize = 0x0308;
 #[cfg(any(feature = "measure", feature = "vehicle"))]
-const OFF_PC_HT_PLAYER_OWNER: usize = 0x13F0;
+const OFF_PC_HT_PLAYER_OWNER: usize = 0x14E0;
 // AHTPlayerCharacter::CurrentDisplayCharacterID.
 #[cfg(any(feature = "measure", feature = "vehicle"))]
-const OFF_CURRENT_CHARACTER_ID: usize = 0x2ACC;
+const OFF_CURRENT_CHARACTER_ID: usize = 0x2B3C;
 
 // FCameraSettings::PlayerFadeDistance::{bAmend u8@0, TargetValue f32@4}
 const OFF_FADE_AMEND: usize = 0x558;
@@ -35,47 +35,47 @@ const OFF_HIDE_AMEND: usize = 0x560;
 const OFF_HIDE_TARGET: usize = 0x564;
 // AHTPlayerCameraManager members with an FCameraSettings base.
 const SETTINGS: [usize; 28] = [
-    0x4950, // RunSettings
-    0x5038, // FightingSettings
-    0x5710, // InLiftSettings
-    0x5C80, // JumpingSettings
-    0x61F8, // LockTargetSettings
-    0x6778, // SpecialBoxSettings
-    0x6CF0, // TimeClockSettings
-    0x7268, // BossCameraSettings
-    0x77E0, // TenacityBreakCameraSettings
-    0x7DE8, // SwimmingSettings
-    0x8360, // ClimbingSettings
-    0x8920, // ShopSettings
-    0x8EE0, // CarTPSettings
-    0x9470, // SitSettings
-    0x99E0, // BoardTrainSettings
-    0x9F70, // DialogueCameraSettings
-    0xA508, // LoadingCameraSettings
-    0xAA88, // GlidingCameraSettings
-    0xAFF8, // LiningTargetCameraSettings
-    0xB568, // RollerCoasterCameraSettings
-    0xBAD8, // NormalCameraSettings
-    0xC048, // RideNormalCameraSettings
-    0xC5B8, // LockNpcSettings
-    0xCBE0, // SelfieSettings
-    0xD290, // CustomCameraSetting
-    0xD850, // VersatileSettings
-    0xDDC0, // LastStateRealVersatileSettings
-    0xEBA0, // SelfCameraSetting
+    0x4960, // RunSettings
+    0x5048, // FightingSettings
+    0x5720, // InLiftSettings
+    0x5C90, // JumpingSettings
+    0x6208, // LockTargetSettings
+    0x6788, // SpecialBoxSettings
+    0x6D00, // TimeClockSettings
+    0x7278, // BossCameraSettings
+    0x77F0, // TenacityBreakCameraSettings
+    0x7DF8, // SwimmingSettings
+    0x8370, // ClimbingSettings
+    0x8930, // ShopSettings
+    0x8EF0, // CarTPSettings
+    0x9480, // SitSettings
+    0x99F0, // BoardTrainSettings
+    0x9F80, // DialogueCameraSettings
+    0xA518, // LoadingCameraSettings
+    0xAA98, // GlidingCameraSettings
+    0xB008, // LiningTargetCameraSettings
+    0xB578, // RollerCoasterCameraSettings
+    0xBAE8, // NormalCameraSettings
+    0xC058, // RideNormalCameraSettings
+    0xC5C8, // LockNpcSettings
+    0xCBF0, // SelfieSettings
+    0xD2A8, // CustomCameraSetting
+    0xD868, // VersatileSettings
+    0xDDD8, // LastStateRealVersatileSettings
+    0xEBC0, // SelfCameraSetting
 ];
 // AHTPlayerCameraManager::ActorFadeCurve
-const ACTOR_FADE_CURVE: usize = 0x37D0;
+const ACTOR_FADE_CURVE: usize = 0x37E0;
 // AHTPlayerCameraManager::CollisionFadeTotalDuration
-const COLLISION_FADE_DURATION: usize = 0x3828;
+const COLLISION_FADE_DURATION: usize = 0x3838;
 // AHTPlayerCameraManager::PlayerFadeSpeed
-const PLAYER_FADE_SPEED: usize = 0x3B58;
+const PLAYER_FADE_SPEED: usize = 0x3B68;
 // AHTPlayerCameraManager::PlayerFadeDistanceSquare
-const PLAYER_FADE_DISTANCE_SQUARE: usize = 0x3B5C;
+const PLAYER_FADE_DISTANCE_SQUARE: usize = 0x3B6C;
 // AHTPlayerCameraManager::PlayerHideDistanceSquare
-const PLAYER_HIDE_DISTANCE_SQUARE: usize = 0x3B60;
+const PLAYER_HIDE_DISTANCE_SQUARE: usize = 0x3B70;
 // AHTPlayerCameraManager::PlayerPitchFadeCurve
-const PLAYER_PITCH_FADE_CURVE: usize = 0x3B68;
+const PLAYER_PITCH_FADE_CURVE: usize = 0x3B78;
 
 // object header block
 const OBJ_BLOCK: usize = 0x28;

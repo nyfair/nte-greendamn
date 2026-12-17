@@ -52,8 +52,8 @@ const ROOT_LAYOUT_STRIDE: usize = 0x18;
 const OFF_ROOT_LAYOUT: usize = 0x08;
 const OFF_ROOT_ADDED_TO_VIEWPORT: usize = 0x10;
 const MAX_UI_ROOTS: u32 = 8;
-const OFF_MAIN_CHARACTER_INFO: usize = 0x1010;
-const OFF_INFO_AWAKEN: usize = 0x1620;
+const OFF_MAIN_CHARACTER_INFO: usize = 0x1068;
+const OFF_INFO_AWAKEN: usize = 0x1680;
 // UCommonActivatableWidgetContainerBase / UPrimaryGameLayout (CommonUI/CommonGame SDK).
 const OFF_CONTAINER_DISPLAYED: usize = 0x1A0;
 const OFF_LAYOUT_LAYERS: usize = 0x390;

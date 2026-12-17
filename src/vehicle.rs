@@ -1,9 +1,9 @@
 // AHTPlayerCharacter: default character ID and land appearance flag.
-const OFF_DEFAULT_CHARACTER: usize = 0x2A90;
-const OFF_SHOW_MAIN_MESH: usize = 0x2F39;
+const OFF_DEFAULT_CHARACTER: usize = 0x2AF0;
+const OFF_SHOW_MAIN_MESH: usize = 0x2FC9;
 // AHTAbilityCharacter::DrivingState / WaterVehicleDrivingState.
-const OFF_LAND_STATE: usize = 0x1300;
-const OFF_WATER_STATE: usize = 0x1528;
+const OFF_LAND_STATE: usize = 0x1328;
+const OFF_WATER_STATE: usize = 0x1560;
 // HTGame_structs.hpp: FCharacterVehicleState / FCharacterWaterVehicleState.
 const OFF_LAND_PHASE: usize = 0x00;
 const OFF_LAND_SEAT: usize = 0x3C;
